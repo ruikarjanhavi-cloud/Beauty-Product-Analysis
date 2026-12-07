@@ -1,0 +1,16 @@
+BEAUTY PRODUCT SENTIMENT ANALYSIS REPORT
+=============================================
+
+Total Reviews: 19961
+
+Sentiment Counts:
+sentiment
+Positive    15880
+Negative     2415
+Neutral      1666
+
+Sentiment Percentages:
+sentiment
+Positive    79.56
+Negative    12.10
+Neutral      8.35

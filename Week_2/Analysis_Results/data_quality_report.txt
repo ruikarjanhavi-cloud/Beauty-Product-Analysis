@@ -1,0 +1,44 @@
+BEAUTY PRODUCT DATA QUALITY REPORT
+==================================================
+
+Total Records: 20000
+Total Columns: 9
+
+Missing Values:
+product_id           0
+parent_product_id    0
+user_id              0
+rating               0
+review_title         3
+review_text          2
+review_date          0
+helpful_votes        0
+verified_purchase    0
+
+Duplicate Records:
+36
+
+Invalid Ratings:
+0
+
+Data Types:
+product_id            object
+parent_product_id     object
+user_id               object
+rating               float64
+review_title          object
+review_text           object
+review_date            int64
+helpful_votes          int64
+verified_purchase       bool
+
+Missing Value Percentage:
+product_id           0.00
+parent_product_id    0.00
+user_id              0.00
+rating               0.00
+review_title         0.02
+review_text          0.01
+review_date          0.00
+helpful_votes        0.00
+verified_purchase    0.00

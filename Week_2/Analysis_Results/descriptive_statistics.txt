@@ -1,0 +1,23 @@
+BEAUTY PRODUCT DESCRIPTIVE STATISTICS
+=============================================
+
+Total Reviews: 19961
+Total Products: 12690
+Total Users: 14748
+
+Average Rating: 4.09
+Median Rating: 5.0
+Standard Deviation: 1.33
+
+Rating Distribution:
+rating
+1.0     1898
+2.0     1204
+3.0     1922
+4.0     3030
+5.0    11907
+
+Verified Purchase Distribution:
+verified_purchase
+True     15891
+False     4070
