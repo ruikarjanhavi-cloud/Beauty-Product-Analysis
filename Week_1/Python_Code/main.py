@@ -1,13 +1,17 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-import os
+from pathlib import Path
 
-# Load cleaned reviews
-df = pd.read_csv(
-    "data/processed/cleaned_reviews.csv",
-    low_memory=False
-)
+# Project paths
+BASE_DIR = Path(__file__).resolve().parents[1]
+
+DATA_PATH = BASE_DIR / "Dataset" / "processed" / "cleaned_reviews.csv"
+RESULT_PATH = BASE_DIR / "Analysis_Results" / "skin_type_analysis.csv"
+GRAPH_PATH = BASE_DIR / "Graphs" / "skin_type_analysis.png"
+
+# Load dataset
+df = pd.read_csv(DATA_PATH, low_memory=False)
 
 # Remove missing skin types
 skin_df = df.dropna(subset=["skin_type"]).copy()
@@ -19,23 +23,17 @@ skin_analysis = skin_df.groupby("skin_type").agg(
 ).reset_index()
 
 skin_analysis = skin_analysis.sort_values(
-    by="Total_Reviews", ascending=False
+    by="Total_Reviews",
+    ascending=False
 )
 
 print("\n--- SKIN TYPE ANALYSIS ---")
 print(skin_analysis)
 
 # Save analysis
-os.makedirs("data/processed", exist_ok=True)
-
-skin_analysis.to_csv(
-    "data/processed/skin_type_analysis.csv",
-    index=False
-)
+skin_analysis.to_csv(RESULT_PATH, index=False)
 
 # Create graph
-os.makedirs("reports/graphs", exist_ok=True)
-
 plt.figure(figsize=(10, 6))
 
 sns.barplot(
@@ -49,7 +47,7 @@ plt.xlabel("Total Reviews")
 plt.ylabel("Skin Type")
 plt.tight_layout()
 
-plt.savefig("reports/graphs/skin_type_analysis.png")
+plt.savefig(GRAPH_PATH)
 plt.show()
 
 print("\nSkin Type Analysis Completed Successfully!")

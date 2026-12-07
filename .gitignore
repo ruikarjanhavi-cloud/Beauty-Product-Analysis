@@ -8,3 +8,5 @@ data/raw/reviews_0-250.csv
 venv/
 __pycache__/
 *.pyc
+
+Week_1/Dataset/processed/cleaned_reviews.csv
