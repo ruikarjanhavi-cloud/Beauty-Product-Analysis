@@ -2,4 +2,9 @@ venv/
 .venv/
 __pycache__/
 *.pyc
-.DS_Store
+.DS_StoreWeek_2/Dataset/All_Beauty.jsonl.gz
+data/processed/cleaned_reviews.csv
+data/raw/reviews_0-250.csv
+venv/
+__pycache__/
+*.pyc
