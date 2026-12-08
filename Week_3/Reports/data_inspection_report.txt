@@ -1,0 +1,46 @@
+BEAUTY PRODUCT ANALYSIS - DATA INSPECTION REPORT
+=======================================================
+
+Total Rows: 20000
+Total Columns: 9
+
+COLUMN NAMES:
+['product_id', 'parent_product_id', 'user_id', 'rating', 'review_title', 'review_text', 'review_date', 'helpful_votes', 'verified_purchase']
+
+MISSING VALUES:
+product_id           0
+parent_product_id    0
+user_id              0
+rating               0
+review_title         3
+review_text          2
+review_date          0
+helpful_votes        0
+verified_purchase    0
+
+Duplicate Records: 36
+
+DATA TYPES:
+product_id            object
+parent_product_id     object
+user_id               object
+rating               float64
+review_title          object
+review_text           object
+review_date            int64
+helpful_votes          int64
+verified_purchase       bool
+
+STATISTICAL SUMMARY:
+        product_id parent_product_id                       user_id        rating review_title review_text   review_date  helpful_votes verified_purchase
+count        20000             20000                         20000  20000.000000        19997       19998  2.000000e+04   20000.000000             20000
+unique       12692             12393                         14750           NaN        14675       19353           NaN            NaN                 2
+top     B007IAE5WY        B085BB7B1M  AG73BVBKUOH22USSFJA5ZWL7AKXA           NaN   Five Stars     Love it           NaN            NaN              True
+freq            64                64                           165           NaN         1212          39           NaN            NaN             15925
+mean           NaN               NaN                           NaN      4.094800          NaN         NaN  1.549448e+12       0.994900               NaN
+std            NaN               NaN                           NaN      1.334429          NaN         NaN  7.939079e+10       5.778421               NaN
+min            NaN               NaN                           NaN      1.000000          NaN         NaN  1.039554e+12       0.000000               NaN
+25%            NaN               NaN                           NaN      3.000000          NaN         NaN  1.493162e+12       0.000000               NaN
+50%            NaN               NaN                           NaN      5.000000          NaN         NaN  1.565282e+12       0.000000               NaN
+75%            NaN               NaN                           NaN      5.000000          NaN         NaN  1.610259e+12       1.000000               NaN
+max            NaN               NaN                           NaN      5.000000          NaN         NaN  1.679249e+12     430.000000               NaN

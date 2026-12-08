@@ -1,0 +1,20 @@
+BEAUTY PRODUCT ANALYSIS
+DATA CLEANING REPORT
+========================================
+
+Original Records: 20000
+Records After Cleaning: 19964
+Duplicates Removed: 36
+
+Missing Values After Cleaning:
+product_id           0
+parent_product_id    0
+user_id              0
+rating               0
+review_title         0
+review_text          0
+review_date          0
+helpful_votes        0
+verified_purchase    0
+
+Cleaning completed successfully!

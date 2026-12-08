@@ -1,0 +1,29 @@
+BEAUTY PRODUCT ANALYSIS
+AUTOMATED PREPROCESSING PIPELINE REPORT
+==================================================
+
+Original Records: 20000
+Final Records: 19964
+Duplicates Removed: 36
+Invalid Ratings: 0
+Negative Helpful Votes: 0
+Helpful Votes Outliers: 1706
+Final Columns: 11
+
+Missing Values:
+product_id                  0
+parent_product_id           0
+user_id                     0
+rating                      0
+review_title                0
+review_text                 0
+review_date                 0
+helpful_votes               0
+verified_purchase           0
+rating_normalized           0
+helpful_votes_normalized    0
+
+Final Dataset Information:
+(19964, 11)
+
+Pipeline Executed Successfully!

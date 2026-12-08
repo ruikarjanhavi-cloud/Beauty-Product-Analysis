@@ -1,0 +1,7 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,20000,19964
+Total Columns,9,11
+Missing Values,5,0
+Duplicate Records,36,0
+Invalid Ratings,0,0
+Negative Helpful Votes,0,0

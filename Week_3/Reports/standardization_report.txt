@@ -1,0 +1,20 @@
+DATA STANDARDIZATION REPORT
+========================================
+
+Total Records: 20000
+Invalid Ratings: 0
+Negative Helpful Votes: 0
+
+Missing Values:
+product_id           0
+parent_product_id    0
+user_id              0
+rating               0
+review_title         3
+review_text          2
+review_date          0
+helpful_votes        0
+verified_purchase    0
+
+Date Range:
+2002-12-10 20:54:52+00:00 to 2023-03-19 17:58:46.287000+00:00

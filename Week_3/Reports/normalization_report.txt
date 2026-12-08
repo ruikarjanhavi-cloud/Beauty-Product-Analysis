@@ -1,0 +1,19 @@
+DATA NORMALIZATION REPORT
+========================================
+
+Normalization Method: MinMaxScaler
+
+Normalized Columns:
+1. rating_normalized
+2. helpful_votes_normalized
+
+Statistical Summary:
+       rating_normalized  helpful_votes_normalized
+count       20000.000000              20000.000000
+mean            0.773700                  0.002314
+std             0.333607                  0.013438
+min             0.000000                  0.000000
+25%             0.500000                  0.000000
+50%             1.000000                  0.000000
+75%             1.000000                  0.002326
+max             1.000000                  1.000000
