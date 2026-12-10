@@ -1,0 +1,10 @@
+Feature,Standardization_Method,Normalization_Method
+review_length,StandardScaler,MinMaxScaler
+title_length,StandardScaler,MinMaxScaler
+customer_review_count,StandardScaler,MinMaxScaler
+review_year,StandardScaler,MinMaxScaler
+review_month,StandardScaler,MinMaxScaler
+review_day,StandardScaler,MinMaxScaler
+review_dayofweek,StandardScaler,MinMaxScaler
+review_engagement,StandardScaler,MinMaxScaler
+product_review_count,StandardScaler,MinMaxScaler
